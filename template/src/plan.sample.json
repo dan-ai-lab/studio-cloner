@@ -1,0 +1,1270 @@
+{
+  "name": "example-paper-pop",
+  "displayName": "Paper Pop (example)",
+  "fps": 30,
+  "durationInFrames": 660,
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "colors": {
+    "background": "#F3EEE4",
+    "surface": "#FFFFFF",
+    "text": "#141414",
+    "accent": "#FF5A1F",
+    "muted": "#9A958C",
+    "onAccent": "#FFFFFF",
+    "accent2": "#2F5BFF"
+  },
+  "footage": [
+    "#F3EEE4",
+    "#141414",
+    "#FFFFFF",
+    "#FF5A1F"
+  ],
+  "safeArea": {
+    "minGap": 56,
+    "x": 96,
+    "y": 220,
+    "w": 888,
+    "h": 1430
+  },
+  "zones": {
+    "graphic": {
+      "x": 96,
+      "y": 300,
+      "w": 888,
+      "h": 640
+    },
+    "caption": {
+      "x": 110,
+      "y": 1370,
+      "w": 860,
+      "h": 160
+    },
+    "face": {
+      "x": 356,
+      "y": 518,
+      "w": 367,
+      "h": 384
+    },
+    "image": {
+      "x": 96,
+      "y": 220,
+      "w": 888,
+      "h": 344
+    },
+    "marker": {
+      "x": 96,
+      "y": 1075,
+      "w": 888,
+      "h": 346
+    },
+    "note": {
+      "x": 96,
+      "y": 800,
+      "w": 888,
+      "h": 140
+    }
+  },
+  "face": {
+    "x": 356,
+    "y": 518,
+    "w": 367,
+    "h": 384
+  },
+  "eyeLineY": 690,
+  "split": {
+    "ratio": 0.5,
+    "order": "footage-top"
+  },
+  "frame": null,
+  "transition": {
+    "type": "cut",
+    "frames": 0
+  },
+  "graphicBackground": "background",
+  "screen": {
+    "background": [
+      "background"
+    ],
+    "surface": "surface",
+    "ink": "text",
+    "line": "rgba(0,0,0,.08)",
+    "scrollPxPerSec": 0,
+    "window": {
+      "x": 65,
+      "y": 384,
+      "w": 950,
+      "h": 960,
+      "radius": 24,
+      "shadow": "0 30px 80px rgba(0,0,0,.28)"
+    },
+    "dock": false,
+    "dockY": 1421,
+    "cursor": {
+      "size": 49,
+      "color": "#111111"
+    }
+  },
+  "shotDrift": {
+    "zoomPerSec": 0.012,
+    "panXPerSec": 0
+  },
+  "caption": {
+    "mode": "phrase",
+    "wordsPerGroup": 3,
+    "uppercase": false,
+    "font": {
+      "family": "Inter",
+      "weight": 800
+    },
+    "fontSize": 66,
+    "lineHeight": 1.1,
+    "letterSpacing": 0,
+    "maxWidth": 860,
+    "color": "#141414",
+    "highlight": {
+      "type": "box",
+      "color": "#FF5A1F",
+      "textColor": "#FFFFFF"
+    },
+    "fill": null,
+    "emphasis": null,
+    "quote": null,
+    "stroke": null,
+    "shadow": null,
+    "box": null,
+    "centerY": 1450,
+    "align": "center",
+    "left": 96,
+    "lineColors": null,
+    "enter": {
+      "type": "pop",
+      "frames": 4,
+      "easing": [
+        0.2,
+        0.9,
+        0.3,
+        1.2
+      ],
+      "fromScale": 0.85
+    }
+  },
+  "graphics": {
+    "radius": 28,
+    "padding": 44,
+    "border": {
+      "width": 4,
+      "color": "text"
+    },
+    "shadow": "8px 8px 0 #141414",
+    "bg": "surface",
+    "fg": "text",
+    "accent": "accent",
+    "titleFont": {
+      "family": "Archivo Black",
+      "weight": 400
+    },
+    "bodyFont": {
+      "family": "Inter",
+      "weight": 600
+    },
+    "labelFont": {
+      "family": "Inter",
+      "weight": 600
+    },
+    "titleSize": 96,
+    "bodySize": 46,
+    "titleOnCard": true,
+    "uppercaseTitles": true,
+    "align": "center",
+    "hug": true,
+    "subColor": "text",
+    "statColor": "accent",
+    "letterSpacing": 0,
+    "count": {
+      "frames": 20,
+      "easing": [
+        0.33,
+        1,
+        0.68,
+        1
+      ]
+    },
+    "cards": {
+      "bg": "#FFFFFF",
+      "fg": "text",
+      "numberColor": "accent",
+      "border": "accent",
+      "radius": 22,
+      "dimOpacity": 0.35,
+      "focusScale": 1.04,
+      "frames": 8,
+      "size": 81,
+      "width": 817
+    },
+    "statSize": 154,
+    "title": {
+      "font": {
+        "family": "Archivo Black",
+        "weight": 400
+      },
+      "size": 96,
+      "lineHeight": 1,
+      "uppercase": true,
+      "color": "text",
+      "gradient": null,
+      "gradientAngle": 180,
+      "box": null,
+      "reveal": {
+        "type": "none",
+        "frames": 8,
+        "stagger": 1
+      },
+      "sweep": null,
+      "shadow": "0 4px 18px rgba(0,0,0,.35)",
+      "letterSpacing": 0
+    },
+    "marker": {
+      "font": {
+        "family": "Archivo Black",
+        "weight": 400
+      },
+      "size": 162,
+      "color": "#FFFFFF",
+      "shadow": "0 6px 24px rgba(0,0,0,.45)"
+    },
+    "note": {
+      "font": {
+        "family": "Caveat",
+        "weight": 600
+      },
+      "size": 54,
+      "color": "#FFFFFF",
+      "rotate": -2
+    },
+    "label": {
+      "font": {
+        "family": "Inter",
+        "weight": 600
+      },
+      "size": 46,
+      "color": "text",
+      "bg": null,
+      "radius": 999
+    },
+    "image": {
+      "size": 324,
+      "iconSize": 178,
+      "radius": 18,
+      "shadow": "0 14px 34px rgba(0,0,0,.4)",
+      "gap": 18
+    }
+  },
+  "shots": [
+    {
+      "from": 0,
+      "to": 81,
+      "layout": "full",
+      "punch": 1,
+      "offsetX": 0,
+      "beat": 0
+    },
+    {
+      "from": 81,
+      "to": 173,
+      "layout": "full",
+      "punch": 1.14,
+      "offsetX": -30,
+      "beat": 1
+    },
+    {
+      "from": 173,
+      "to": 239,
+      "layout": "split",
+      "punch": 1,
+      "offsetX": 24,
+      "beat": 2
+    },
+    {
+      "from": 239,
+      "to": 278,
+      "layout": "split",
+      "punch": 1.14,
+      "offsetX": 0,
+      "beat": 2
+    },
+    {
+      "from": 278,
+      "to": 370,
+      "layout": "full",
+      "punch": 1,
+      "offsetX": -30,
+      "beat": 3
+    },
+    {
+      "from": 370,
+      "to": 463,
+      "layout": "full",
+      "punch": 1.14,
+      "offsetX": 24,
+      "beat": 4
+    },
+    {
+      "from": 463,
+      "to": 556,
+      "layout": "graphic",
+      "punch": 1,
+      "offsetX": 0,
+      "beat": 5
+    },
+    {
+      "from": 556,
+      "to": 612,
+      "layout": "full",
+      "punch": 1.14,
+      "offsetX": -30,
+      "beat": 6
+    },
+    {
+      "from": 612,
+      "to": 660,
+      "layout": "full",
+      "punch": 1,
+      "offsetX": 24,
+      "beat": 6
+    }
+  ],
+  "overlays": [
+    {
+      "kind": "title",
+      "text": "Not a template",
+      "from": 2,
+      "to": 81,
+      "zone": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "beat": 0,
+      "layout": "full",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    },
+    {
+      "kind": "list",
+      "text": "Measured",
+      "items": [
+        "Colours",
+        "Fonts",
+        "Pace",
+        "Sound"
+      ],
+      "from": 175,
+      "to": 278,
+      "zone": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "beat": 2,
+      "layout": "split",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    },
+    {
+      "kind": "stat",
+      "value": "3",
+      "label": "cuts per 10 s",
+      "from": 280,
+      "to": 370,
+      "zone": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "beat": 3,
+      "layout": "full",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    },
+    {
+      "kind": "card",
+      "text": "On the cut",
+      "label": "never mid-shot",
+      "from": 372,
+      "to": 463,
+      "zone": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "beat": 4,
+      "layout": "full",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    },
+    {
+      "kind": "title",
+      "text": "Invent inside it",
+      "from": 465,
+      "to": 556,
+      "zone": {
+        "x": 96,
+        "y": 220,
+        "w": 888,
+        "h": 1094
+      },
+      "beat": 5,
+      "layout": "graphic",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    },
+    {
+      "kind": "label",
+      "text": "your clip here",
+      "from": 558,
+      "to": 660,
+      "zone": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "beat": 6,
+      "layout": "full",
+      "mask": false,
+      "enter": {
+        "type": "pop",
+        "frames": 7,
+        "easing": [
+          0.34,
+          1.45,
+          0.64,
+          1
+        ],
+        "fromScale": 0.6
+      },
+      "exit": {
+        "type": "fade",
+        "frames": 5,
+        "easing": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "stagger": 6,
+      "src": null,
+      "srcs": []
+    }
+  ],
+  "captions": [
+    {
+      "from": 1,
+      "to": 36,
+      "words": [
+        {
+          "text": "Your",
+          "from": 3,
+          "to": 15,
+          "emph": false
+        },
+        {
+          "text": "style",
+          "from": 15,
+          "to": 29,
+          "emph": false
+        },
+        {
+          "text": "is",
+          "from": 29,
+          "to": 38,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": false
+    },
+    {
+      "from": 36,
+      "to": 82,
+      "words": [
+        {
+          "text": "not",
+          "from": 38,
+          "to": 49,
+          "emph": false
+        },
+        {
+          "text": "a",
+          "from": 49,
+          "to": 56,
+          "emph": false
+        },
+        {
+          "text": "template.",
+          "from": 56,
+          "to": 77,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 82,
+      "to": 105,
+      "words": [
+        {
+          "text": "It",
+          "from": 84,
+          "to": 92,
+          "emph": false
+        },
+        {
+          "text": "is",
+          "from": 92,
+          "to": 101,
+          "emph": false
+        },
+        {
+          "text": "a",
+          "from": 101,
+          "to": 107,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 105,
+      "to": 149,
+      "words": [
+        {
+          "text": "handwriting",
+          "from": 107,
+          "to": 131,
+          "emph": false
+        },
+        {
+          "text": "you",
+          "from": 131,
+          "to": 141,
+          "emph": false
+        },
+        {
+          "text": "can",
+          "from": 141,
+          "to": 151,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 149,
+      "to": 174,
+      "words": [
+        {
+          "text": "measure.",
+          "from": 151,
+          "to": 169,
+          "emph": true
+        }
+      ],
+      "lines": [
+        [
+          0
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 174,
+      "to": 215,
+      "words": [
+        {
+          "text": "Colours,",
+          "from": 176,
+          "to": 193,
+          "emph": false
+        },
+        {
+          "text": "fonts,",
+          "from": 193,
+          "to": 207,
+          "emph": false
+        },
+        {
+          "text": "pace",
+          "from": 207,
+          "to": 217,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 215,
+      "to": 248,
+      "words": [
+        {
+          "text": "and",
+          "from": 217,
+          "to": 227,
+          "emph": false
+        },
+        {
+          "text": "sound,",
+          "from": 227,
+          "to": 240,
+          "emph": false
+        },
+        {
+          "text": "all",
+          "from": 240,
+          "to": 250,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 248,
+      "to": 279,
+      "words": [
+        {
+          "text": "in",
+          "from": 250,
+          "to": 257,
+          "emph": false
+        },
+        {
+          "text": "numbers.",
+          "from": 257,
+          "to": 274,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 279,
+      "to": 315,
+      "words": [
+        {
+          "text": "Three",
+          "from": 281,
+          "to": 293,
+          "emph": false
+        },
+        {
+          "text": "cuts",
+          "from": 293,
+          "to": 304,
+          "emph": false
+        },
+        {
+          "text": "every",
+          "from": 304,
+          "to": 317,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 315,
+      "to": 352,
+      "words": [
+        {
+          "text": "ten",
+          "from": 317,
+          "to": 326,
+          "emph": false
+        },
+        {
+          "text": "seconds",
+          "from": 326,
+          "to": 341,
+          "emph": false
+        },
+        {
+          "text": "feels",
+          "from": 341,
+          "to": 354,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 352,
+      "to": 371,
+      "words": [
+        {
+          "text": "calm.",
+          "from": 354,
+          "to": 366,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 371,
+      "to": 414,
+      "words": [
+        {
+          "text": "Every",
+          "from": 373,
+          "to": 386,
+          "emph": false
+        },
+        {
+          "text": "graphic",
+          "from": 386,
+          "to": 403,
+          "emph": false
+        },
+        {
+          "text": "lands",
+          "from": 403,
+          "to": 416,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 414,
+      "to": 445,
+      "words": [
+        {
+          "text": "right",
+          "from": 416,
+          "to": 429,
+          "emph": false
+        },
+        {
+          "text": "on",
+          "from": 429,
+          "to": 438,
+          "emph": false
+        },
+        {
+          "text": "the",
+          "from": 438,
+          "to": 447,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 445,
+      "to": 464,
+      "words": [
+        {
+          "text": "cut.",
+          "from": 447,
+          "to": 459,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 464,
+      "to": 498,
+      "words": [
+        {
+          "text": "Then",
+          "from": 466,
+          "to": 477,
+          "emph": false
+        },
+        {
+          "text": "you",
+          "from": 477,
+          "to": 486,
+          "emph": false
+        },
+        {
+          "text": "invent",
+          "from": 486,
+          "to": 500,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 498,
+      "to": 541,
+      "words": [
+        {
+          "text": "something",
+          "from": 500,
+          "to": 519,
+          "emph": false
+        },
+        {
+          "text": "new",
+          "from": 519,
+          "to": 529,
+          "emph": false
+        },
+        {
+          "text": "inside",
+          "from": 529,
+          "to": 543,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 541,
+      "to": 557,
+      "words": [
+        {
+          "text": "it.",
+          "from": 543,
+          "to": 552,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 557,
+      "to": 595,
+      "words": [
+        {
+          "text": "Drop",
+          "from": 559,
+          "to": 572,
+          "emph": false
+        },
+        {
+          "text": "your",
+          "from": 572,
+          "to": 585,
+          "emph": false
+        },
+        {
+          "text": "clip",
+          "from": 585,
+          "to": 597,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 595,
+      "to": 628,
+      "words": [
+        {
+          "text": "in",
+          "from": 597,
+          "to": 607,
+          "emph": false
+        },
+        {
+          "text": "and",
+          "from": 607,
+          "to": 618,
+          "emph": false
+        },
+        {
+          "text": "make",
+          "from": 618,
+          "to": 630,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    },
+    {
+      "from": 628,
+      "to": 660,
+      "words": [
+        {
+          "text": "it",
+          "from": 630,
+          "to": 640,
+          "emph": false
+        },
+        {
+          "text": "yours.",
+          "from": 640,
+          "to": 656,
+          "emph": false
+        }
+      ],
+      "lines": [
+        [
+          0,
+          1
+        ]
+      ],
+      "quote": false,
+      "contiguous": true
+    }
+  ],
+  "sfx": [
+    {
+      "frame": 0,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 151,
+      "type": "pop",
+      "on": "caption-emphasis",
+      "src": null,
+      "volume": 0,
+      "targetDb": -32
+    },
+    {
+      "frame": 172,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 173,
+      "type": "hit",
+      "on": "cut",
+      "src": null,
+      "volume": 0,
+      "targetDb": -26
+    },
+    {
+      "frame": 277,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 278,
+      "type": "hit",
+      "on": "cut",
+      "src": null,
+      "volume": 0,
+      "targetDb": -26
+    },
+    {
+      "frame": 369,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 462,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 463,
+      "type": "hit",
+      "on": "cut",
+      "src": null,
+      "volume": 0,
+      "targetDb": -26
+    },
+    {
+      "frame": 555,
+      "type": "whoosh",
+      "on": "graphic-in",
+      "src": null,
+      "volume": 0,
+      "targetDb": -29
+    },
+    {
+      "frame": 612,
+      "type": "hit",
+      "on": "cut",
+      "src": null,
+      "volume": 0,
+      "targetDb": -26
+    }
+  ],
+  "bed": null,
+  "input": null,
+  "fonts": [],
+  "guides": false,
+  "placeholderLabel": "your clip here"
+}

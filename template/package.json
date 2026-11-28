@@ -1,0 +1,21 @@
+{
+  "name": "studio-cloner-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion template used by Studio Cloner to render style demos. Copied to work/remotion before use.",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts Demo out/demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

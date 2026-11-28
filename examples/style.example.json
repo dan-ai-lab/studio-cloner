@@ -1,0 +1,337 @@
+{
+  "schema": "studio-cloner/style@1",
+  "name": "example-paper-pop",
+  "displayName": "Paper Pop (example)",
+  "summary": "MADE-UP EXAMPLE. Warm paper background, heavy black display type, one orange accent, cards that pop in with a small overshoot, three-word captions low in frame, a whoosh under every graphic.",
+  "example": true,
+  "sources": [
+    {
+      "id": "v1",
+      "url": "https://example.com/reference-video-1",
+      "title": "Reference video 1 (example)",
+      "takes": [
+        "colors",
+        "fonts",
+        "graphics",
+        "motion",
+        "moves"
+      ]
+    },
+    {
+      "id": "v2",
+      "url": "https://example.com/reference-video-2",
+      "title": "Reference video 2 (example)",
+      "takes": [
+        "caption",
+        "pace",
+        "sound"
+      ]
+    }
+  ],
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "safeArea": {
+    "x": 96,
+    "y": 220,
+    "w": 888,
+    "h": 1430,
+    "minGap": 56
+  },
+  "colors": {
+    "background": "#F3EEE4",
+    "surface": "#FFFFFF",
+    "text": "#141414",
+    "accent": "#FF5A1F",
+    "accent2": "#2F5BFF",
+    "muted": "#9A958C",
+    "onAccent": "#FFFFFF",
+    "from": [
+      "video#1 @ 00:02.0",
+      "video#1 @ 00:07.4"
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#F3EEE4",
+      "share": 0.46,
+      "role": "background"
+    },
+    {
+      "hex": "#141414",
+      "share": 0.12,
+      "role": "text"
+    },
+    {
+      "hex": "#FFFFFF",
+      "share": 0.1,
+      "role": "surface"
+    },
+    {
+      "hex": "#FF5A1F",
+      "share": 0.05,
+      "role": "accent"
+    }
+  ],
+  "fonts": {
+    "display": {
+      "family": "Archivo Black",
+      "weight": 400,
+      "observed": "very heavy grotesk, tight spacing",
+      "from": [
+        "video#1 @ 00:01.0"
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 600,
+      "observed": "neutral sans, semi-bold",
+      "from": [
+        "video#1 @ 00:07.4"
+      ]
+    },
+    "caption": {
+      "family": "Inter",
+      "weight": 800,
+      "observed": "extra-bold sans, sentence case",
+      "from": [
+        "video#2 @ 00:03.1"
+      ]
+    }
+  },
+  "caption": {
+    "mode": "phrase",
+    "wordsPerGroup": 3,
+    "uppercase": false,
+    "fontSize": 66,
+    "lineHeight": 1.1,
+    "letterSpacing": 0,
+    "maxWidth": 860,
+    "color": "#141414",
+    "highlight": {
+      "type": "box",
+      "color": "#FF5A1F",
+      "textColor": "#FFFFFF"
+    },
+    "stroke": null,
+    "shadow": null,
+    "box": null,
+    "centerY": 1450,
+    "align": "center",
+    "leadFrames": 2,
+    "enter": {
+      "type": "pop",
+      "frames": 4,
+      "easing": [
+        0.2,
+        0.9,
+        0.3,
+        1.2
+      ],
+      "fromScale": 0.85
+    },
+    "from": [
+      "video#2 @ 00:03.1",
+      "video#2 @ 00:09.8"
+    ]
+  },
+  "layout": {
+    "eyeLineY": 690,
+    "zones": {
+      "graphic": {
+        "x": 96,
+        "y": 300,
+        "w": 888,
+        "h": 640
+      },
+      "caption": {
+        "x": 110,
+        "y": 1370,
+        "w": 860,
+        "h": 160
+      },
+      "face": {
+        "x": 356,
+        "y": 518,
+        "w": 367,
+        "h": 384
+      }
+    },
+    "layouts": [
+      "full",
+      "split",
+      "graphic"
+    ],
+    "split": {
+      "ratio": 0.5,
+      "order": "footage-top"
+    },
+    "from": [
+      "video#1 @ 00:04.0",
+      "video#2 @ 00:12.5"
+    ]
+  },
+  "pace": {
+    "cutsPerMin": 22,
+    "medianShotFrames": 66,
+    "shotFrames": {
+      "p10": 32,
+      "p90": 120
+    },
+    "distribution": {
+      "<0.5s": 0,
+      "0.5-1s": 3,
+      "1-2s": 7,
+      "2-3s": 6,
+      "3-5s": 4,
+      "5s+": 1
+    },
+    "punchIns": [
+      1,
+      1.14
+    ],
+    "transition": {
+      "type": "cut",
+      "frames": 0
+    },
+    "from": [
+      "video#2 @ 00:00.0-00:58.0"
+    ]
+  },
+  "motion": {
+    "enter": {
+      "type": "pop",
+      "frames": 7,
+      "easing": [
+        0.34,
+        1.45,
+        0.64,
+        1
+      ],
+      "fromScale": 0.6
+    },
+    "exit": {
+      "type": "fade",
+      "frames": 5,
+      "easing": [
+        0.4,
+        0,
+        1,
+        1
+      ]
+    },
+    "graphicDelayFrames": 2,
+    "listStaggerFrames": 6,
+    "from": [
+      "video#1 @ 00:04.0",
+      "video#1 @ 00:11.2"
+    ]
+  },
+  "graphics": {
+    "radius": 28,
+    "padding": 44,
+    "border": {
+      "width": 4,
+      "color": "text"
+    },
+    "shadow": "8px 8px 0 #141414",
+    "bg": "surface",
+    "fg": "text",
+    "accent": "accent",
+    "titleSize": 96,
+    "bodySize": 46,
+    "titleOnCard": true,
+    "uppercaseTitles": true,
+    "from": [
+      "video#1 @ 00:04.2"
+    ]
+  },
+  "moves": [
+    {
+      "name": "Stamp pop",
+      "what": "A bordered card scales up past full size and settles, with a whoosh starting 3 frames before it appears.",
+      "timeline": [
+        {
+          "frame": -3,
+          "state": "whoosh starts"
+        },
+        {
+          "frame": 0,
+          "state": "card at 60% size, invisible"
+        },
+        {
+          "frame": 4,
+          "state": "card at 108%, fully opaque"
+        },
+        {
+          "frame": 7,
+          "state": "card settles at 100%"
+        }
+      ],
+      "kit": "motion.enter (pop)",
+      "from": [
+        "video#1 @ 00:04.0",
+        "video#1 @ 00:11.2"
+      ]
+    }
+  ],
+  "sound": {
+    "voiceRefDb": -20,
+    "lufs": -14,
+    "cues": [
+      {
+        "type": "whoosh",
+        "on": "graphic-in",
+        "offsetFrames": -3,
+        "levelVsVoiceDb": -9,
+        "every": 1,
+        "from": [
+          "video#2 @ 00:04.0"
+        ]
+      },
+      {
+        "type": "hit",
+        "on": "cut",
+        "offsetFrames": 0,
+        "levelVsVoiceDb": -6,
+        "every": 0.5,
+        "from": [
+          "video#2 @ 00:09.0"
+        ]
+      },
+      {
+        "type": "pop",
+        "on": "caption-emphasis",
+        "offsetFrames": 0,
+        "levelVsVoiceDb": -12,
+        "every": 1,
+        "from": [
+          "video#2 @ 00:15.3"
+        ]
+      }
+    ],
+    "bed": {
+      "present": true,
+      "levelVsVoiceDb": -20,
+      "from": [
+        "video#2 @ 00:00.0-00:58.0"
+      ]
+    },
+    "from": [
+      "video#2"
+    ]
+  },
+  "voice": {
+    "wordsPerSec": 2.8,
+    "from": [
+      "video#2"
+    ]
+  },
+  "rules": [
+    "A style is a handwriting, not a template: keep the tokens, invent new graphics for every video.",
+    "Captions sit on one fixed line (centre y 1450) and never jump.",
+    "Graphics change on the cut, never mid-shot."
+  ]
+}

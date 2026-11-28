@@ -1,0 +1,81 @@
+{
+  "about": "Demo script: ORIGINAL words and graphics, written fresh for each style. Never reuse the reference creator’s words, logos or footage. Each beat takes a graphics list; sec is optional (otherwise timed from words at voice.wordsPerSec).",
+  "durationSec": 22,
+  "beats": [
+    {
+      "say": "Your style is not a template.",
+      "layout": "full",
+      "graphics": [
+        {
+          "kind": "title",
+          "text": "Not a template"
+        }
+      ]
+    },
+    {
+      "say": "It is a handwriting you can measure.",
+      "layout": "full",
+      "emphasis": [
+        "measure"
+      ]
+    },
+    {
+      "say": "Colours, fonts, pace and sound, all in numbers.",
+      "layout": "split",
+      "graphics": [
+        {
+          "kind": "list",
+          "text": "Measured",
+          "items": [
+            "Colours",
+            "Fonts",
+            "Pace",
+            "Sound"
+          ]
+        }
+      ]
+    },
+    {
+      "say": "Three cuts every ten seconds feels calm.",
+      "layout": "full",
+      "graphics": [
+        {
+          "kind": "stat",
+          "value": "3",
+          "label": "cuts per 10 s"
+        }
+      ]
+    },
+    {
+      "say": "Every graphic lands right on the cut.",
+      "layout": "full",
+      "graphics": [
+        {
+          "kind": "card",
+          "text": "On the cut",
+          "label": "never mid-shot"
+        }
+      ]
+    },
+    {
+      "say": "Then you invent something new inside it.",
+      "layout": "graphic",
+      "graphics": [
+        {
+          "kind": "title",
+          "text": "Invent inside it"
+        }
+      ]
+    },
+    {
+      "say": "Drop your clip in and make it yours.",
+      "layout": "full",
+      "graphics": [
+        {
+          "kind": "label",
+          "text": "your clip here"
+        }
+      ]
+    }
+  ]
+}

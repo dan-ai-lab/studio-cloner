@@ -1,0 +1,39 @@
+# Studio Cloner — keep creator footage, renders and installs out of git
+
+# everything the scripts download, measure and render (reference videos, sheets, proofs, Remotion install)
+work/
+
+# your saved styles are personal (they are built from other people's videos): only the folder ships
+styles/*
+!styles/.gitkeep
+!styles/README.md
+
+# media anywhere else, just in case
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.ogv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.aif
+*.aiff
+*.vtt
+*.srt
+
+# installs and build output
+node_modules/
+template/out/
+template/public/run/
+.remotion/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
